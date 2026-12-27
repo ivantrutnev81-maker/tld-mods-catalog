@@ -7,21 +7,25 @@
       "name": "TLD FrameTime",
       "author": "ivantrutnev81-maker",
       "repo": "ivantrutnev81-maker/tld-mod-optimizer",
-      "short_description": "Профили графики, оптимизация теней и счётчик FPS.",
-      "description": "Настройте дальность теней, эффекты и детализацию через F7. Версия 2.1 добавляет отключение следов шин и распределяет фоновые проверки мира по времени. Переключайте профиль стрелками и Enter. Доступны «Баланс», «Экономный» и «Максимум FPS». Версия 2.0 доступна для отката. Не запускайте вместе с отдельной установкой FrameTime.",
+      "short_description": "Оптимизация мира (5 скриптов), профили графики, тени и счётчик FPS по F7.",
+      "description": "Оптимизация главного потока CPU и рендера для The Long Drive (Godot 4.8). В версии 3.1 добавлена глубокая обратимая оптимизация 5 подсистем подгрузки мира (кактусы, билборды, здания, деревни и горы) с живым переключением в панели F7. Сохранены профили «Баланс», «Экономный» и «Максимум FPS», настройка теней, отключение SSAO/свечения и следов шин. Версии 2.1 и 2.0 доступны для отката. Не запускайте одновременно с отдельной установкой FrameTime.",
       "tags": [
         "графика",
         "FPS",
         "оптимизация"
       ],
-      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/icon.png",
+      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/cover.png",
       "screenshots": [
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/screen1.png",
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/screen2.png"
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/cover.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/02-panel-eco.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/03-panel-maxfps.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/04-road-balance.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/05-road-maxfps.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-optimizer/main/screenshots/v3.1.0/06-deep-opt-off.png"
       ],
       "game_branch": "new-test",
-      "version": "2.1.0",
-      "sha256": "c28a5611d4382b6b77f5d714e16e9dfe7cf457fe338842b31bc34e40ef26437c"
+      "version": "3.1.0",
+      "sha256": "877bb1d321da150f8a51211d2d0f6d0291671e4d2f4f6f9d3c78a4d31f5408ff"
     }
   ]
 }
