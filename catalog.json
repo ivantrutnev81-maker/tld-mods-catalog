@@ -1,6 +1,6 @@
 {
   "catalog_name": "The Long Drive • Мастерская",
-  "updated_at": "2026-12-27",
+  "updated_at": "2026-12-28",
   "mods": [
     {
       "id": "tld_frame",
@@ -26,6 +26,32 @@
       "game_branch": "new-test",
       "version": "3.1.0",
       "sha256": "877bb1d321da150f8a51211d2d0f6d0291671e4d2f4f6f9d3c78a4d31f5408ff"
+    },
+    {
+      "id": "cs_shop_mod",
+      "name": "CS-16 Shop Mod",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-cs-shop",
+      "short_description": "Магазины оружия, аэротруба-скупщик, автоматы Lucky 777, экономика и мультиплеер.",
+      "description": "Придорожные оружейные магазины CS-16 ARMORY у старта и вдоль дороги, 7 видов оружия (AK-47, M4A1, AWP, MP5, M3, Deagle, нож) в стандартном инвентаре [1][2][3][4], скупка предметов и топлива через аэротрубу, автоматы Lucky 777, запуск двигателя на I, пугливые животные и полный мультиплеер. Чистая редакция для библиотеки с оригинальными 3D-моделями Blender и синтезированными звуками (без сторонних файлов Valve).",
+      "tags": [
+        "оружие",
+        "геймплей",
+        "мультиплеер"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/01-shop-exterior.png",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/01-shop-exterior.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/02-shop-counter.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/03-vacuum-station.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/04-slot-machine.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/05-deagle-fp.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/06-ak47-fp.png",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.0/07-awp-fp.png"
+      ],
+      "game_branch": "new-test",
+      "version": "1.6.0",
+      "sha256": "6c6ceaae2b93a6bacda3950b8883108dafdc3206a262ef53a508d5099b3042bb"
     }
   ]
 }
