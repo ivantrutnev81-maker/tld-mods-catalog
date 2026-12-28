@@ -56,6 +56,30 @@
       "game_branch": "new-test",
       "version": "1.6.1",
       "sha256": "f1faead73c5dd1450fd9d87cfd4164be2dcd9296c8708e243849ffd2437dbeb0"
+    },
+    {
+      "id": "night_chase_mod",
+      "name": "Ночная погоня",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-night-chase",
+      "short_description": "Телефон, ночная погоня, экипаж фургона и воздушная тревога.",
+      "description": "Мультиплеерный мод для Godot 4.8. Первый предмет вызывает звонок. Каждую ночь выходит фургон с тремя NPC, днём и ночью появляются дроны. СМС по J. Звуки добавляются отдельно. Первая тестовая версия.",
+      "tags": [
+        "геймплей",
+        "мультиплеер",
+        "погоня"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/escort.jpg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/call.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/sms.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/night.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/escort.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/drone.jpg"
+      ],
+      "game_branch": "new-test",
+      "version": "0.1.0",
+      "sha256": "2e60286967534b3a2e84003afff7ca345010fada91bb9676d946e1c14104bd33"
     }
   ]
 }
