@@ -83,6 +83,27 @@
       "game_branch": "new-test",
       "version": "0.2.0",
       "sha256": "c9926a7b9afa626d361e753e44f61a6e3c39fc90a595fe48b5ddf31f566c7f22"
+    },
+    {
+      "id": "tld_vice_gfx",
+      "name": "TLD Vice / GTA 6 Ultra Graphics",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-vice-graphics",
+      "short_description": "Графика в стиле GTA 6: физическое небо Vice, God-Rays, SSIL GI, SSR, чёткость CAS и меню F8.",
+      "description": "Графический мод нового поколения для The Long Drive (Godot 4.8) с живой настройкой прямо в игре. В версии 1.1.0 убраны пересветы на закатах (мягкая HDR-компрессия неба и сбалансированный Bloom) и усилена чёткость текстур (8-tap AMD CAS + Clarity). Включает 5 пресетов (GTA 6: Vice Sunset, Фотореализм Ultra, Неон Майами, Пустынное Кино, Баланс / FPS+), физическое небо с перистыми облаками и Млечным путём, объёмные лучи солнца, SSIL GI, SSR, тени 4K/8K, лак кузова авто, сравнение До/После по F6 и предпросмотр времени суток. Нажмите F8 в игре для настройки.",
+      "tags": [
+        "графика",
+        "шейдеры",
+        "GTA 6",
+        "атмосфера"
+      ],
+      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-vice-graphics/main/screenshots/v1.1.0/cover.jpg",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-vice-graphics/main/screenshots/v1.1.0/cover.jpg"
+      ],
+      "game_branch": "new-test",
+      "version": "1.1.0",
+      "sha256": "980371401e9c2820dddbc9ea06237f253c09af765744e9b55261f30d73259c35"
     }
   ]
 }
