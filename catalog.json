@@ -59,27 +59,30 @@
     },
     {
       "id": "night_chase_mod",
-      "name": "Ночная погоня",
+      "name": "The SVO Drive",
       "author": "ivantrutnev81-maker",
       "repo": "ivantrutnev81-maker/tld-mod-night-chase",
-      "short_description": "Телефон, ночная погоня, экипаж фургона и воздушная тревога.",
-      "description": "Мультиплеерный мод для Godot 4.8. Первый предмет вызывает звонок. Каждую ночь выходит фургон с тремя NPC, днём и ночью появляются дроны. СМС по J. Звуки добавляются отдельно. Первая тестовая версия.",
+      "short_description": "Ночной патруль, фургон с экипажем, телефон и воздушные тревоги. Мультиплеер.",
+      "description": "Обновление «Ночной погони». Уходите от патруля, гасите фары и прячьтесь за рельефом. Три NPC, смена водителя, физика фургона и волны дронов. Y открывает СМС. После задержания или гибели от взрыва можно возродиться. Всем участникам нужна версия 0.2.0. Слоты WAV пустые.",
       "tags": [
-        "геймплей",
         "мультиплеер",
-        "погоня"
+        "погоня",
+        "транспорт",
+        "геймплей"
       ],
-      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/escort.jpg",
+      "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/detention.jpg",
       "screenshots": [
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/call.jpg",
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/sms.jpg",
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/night.jpg",
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/escort.jpg",
-        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/main/screenshots/v0.1.0/drone.jpg"
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/detention.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/phone.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/flyby.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/call.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/hold.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/arrest.jpg",
+        "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/death.jpg"
       ],
       "game_branch": "new-test",
-      "version": "0.1.0",
-      "sha256": "2e60286967534b3a2e84003afff7ca345010fada91bb9676d946e1c14104bd33"
+      "version": "0.2.0",
+      "sha256": "c9926a7b9afa626d361e753e44f61a6e3c39fc90a595fe48b5ddf31f566c7f22"
     }
   ]
 }
