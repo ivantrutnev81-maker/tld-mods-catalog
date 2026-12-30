@@ -1,6 +1,6 @@
 {
   "catalog_name": "The Long Drive • Мастерская",
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-30",
   "mods": [
     {
       "id": "tld_frame",
@@ -29,15 +29,14 @@
     },
     {
       "id": "cs_shop_mod",
-      "name": "CS-16 Shop Mod",
+      "name": "CS-16 Shop",
       "author": "ivantrutnev81-maker",
       "repo": "ivantrutnev81-maker/tld-mod-cs-shop",
-      "short_description": "Оружейная лавка у дома, скупщик, Lucky 777 и семь видов оружия.",
-      "description": "Редакция из установщика CS-16 Shop 1.6. Начните поездку с $800, найдите лавку у стартового дома и сдайте находки в скупщик справа от прилавка. В комплекте семь видов оружия с анимациями, звуки, три загрузочных экрана и поддержка сетевой игры. Нажмите E для покупки, R для перезарядки, G для сброса. Для возврата к Clean Edition выберите 1.6.0.",
+      "short_description": "Магазин оружия, казино и продажа трофеев.",
+      "description": "Приём оружия Road Arsenal и трофеев боссов через аэротрубу. Поддержка сохранений и сетевой игры.",
       "tags": [
-        "оружие",
-        "геймплей",
-        "мультиплеер"
+        "магазин",
+        "оружие"
       ],
       "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.1/05-ak47.jpg",
       "screenshots": [
@@ -54,21 +53,20 @@
         "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-cs-shop/main/screenshots/v1.6.1/loading3.jpg"
       ],
       "game_branch": "new-test",
-      "version": "1.6.1",
-      "sha256": "f1faead73c5dd1450fd9d87cfd4164be2dcd9296c8708e243849ffd2437dbeb0"
+      "version": "1.6.6",
+      "sha256": "87089e52a30d44e58d0ada39d97e4636c2176baf46fa77cb68762f0c169264d8"
     },
     {
       "id": "night_chase_mod",
       "name": "The SVO Drive",
       "author": "ivantrutnev81-maker",
       "repo": "ivantrutnev81-maker/tld-mod-night-chase",
-      "short_description": "Ночной патруль, фургон с экипажем, телефон и воздушные тревоги. Мультиплеер.",
-      "description": "Обновление «Ночной погони». Уходите от патруля, гасите фары и прячьтесь за рельефом. Три NPC, смена водителя, физика фургона и волны дронов. Y открывает СМС. После задержания или гибели от взрыва можно возродиться. Всем участникам нужна версия 0.2.0. Слоты WAV пустые.",
+      "short_description": "Ночные погони, рейды, телефон и Иван Золо.",
+      "description": "Y в радиусе 5 м от Ивана запускает разговор о TikTok. E открывает викторину. У титана увеличено время на уклонение, ограничена дальность, появилась пауза между атаками. Для титана нужен Road Arsenal. Shift+P открывает меню событий у хоста.",
       "tags": [
-        "мультиплеер",
-        "погоня",
-        "транспорт",
-        "геймплей"
+        "погони",
+        "события",
+        "боссы"
       ],
       "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/detention.jpg",
       "screenshots": [
@@ -81,29 +79,78 @@
         "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-night-chase/v0.2.0/screenshots/v0.2.0/death.jpg"
       ],
       "game_branch": "new-test",
-      "version": "0.2.0",
-      "sha256": "c9926a7b9afa626d361e753e44f61a6e3c39fc90a595fe48b5ddf31f566c7f22"
+      "version": "0.9.7",
+      "sha256": "7244a96fe341a699f9f84e08b09c8b4e0f493d2cdd4fb279fab61f203f7db4fc"
     },
     {
       "id": "tld_vice_gfx",
-      "name": "TLD Vice / GTA 6 Ultra Graphics",
+      "name": "TLD Vice Graphics",
       "author": "ivantrutnev81-maker",
       "repo": "ivantrutnev81-maker/tld-mod-vice-graphics",
-      "short_description": "Графика в стиле GTA 6: физическое небо Vice, God-Rays, SSIL GI, SSR, чёткость CAS и меню F8.",
-      "description": "Графический мод нового поколения для The Long Drive (Godot 4.8) с живой настройкой прямо в игре. В версии 1.1.0 убраны пересветы на закатах (мягкая HDR-компрессия неба и сбалансированный Bloom) и усилена чёткость текстур (8-tap AMD CAS + Clarity). Включает 5 пресетов (GTA 6: Vice Sunset, Фотореализм Ultra, Неон Майами, Пустынное Кино, Баланс / FPS+), физическое небо с перистыми облаками и Млечным путём, объёмные лучи солнца, SSIL GI, SSR, тени 4K/8K, лак кузова авто, сравнение До/После по F6 и предпросмотр времени суток. Нажмите F8 в игре для настройки.",
+      "short_description": "Графика, освещение, облака и погодные эффекты.",
+      "description": "Настройка графики по F8. Профили освещения, тени и атмосферные эффекты.",
       "tags": [
         "графика",
-        "шейдеры",
-        "GTA 6",
-        "атмосфера"
+        "погода"
       ],
       "icon_url": "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-vice-graphics/main/screenshots/v1.1.0/cover.jpg",
       "screenshots": [
         "https://raw.githubusercontent.com/ivantrutnev81-maker/tld-mod-vice-graphics/main/screenshots/v1.1.0/cover.jpg"
       ],
       "game_branch": "new-test",
-      "version": "1.1.0",
-      "sha256": "980371401e9c2820dddbc9ea06237f253c09af765744e9b55261f30d73259c35"
+      "version": "2.0.2",
+      "sha256": "9ee547fb6833fa9bcf6f3cf8d083e2e6bce4a9870daa24329e2d84151d233804"
+    },
+    {
+      "id": "cod4_pack_mod",
+      "name": "Road Arsenal",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-road-arsenal",
+      "version": "0.9.19",
+      "short_description": "Оружие, транспорт и бронетехника. Докачка 771 МиБ.",
+      "description": "После установки перезапустите игру и дождитесь загрузки ресурсов с GitHub в главном меню. После сообщения о завершении перезапустите игру ещё раз. Ресурсы проверяются по SHA-256. Меню открывается по Shift+C.",
+      "tags": [
+        "транспорт",
+        "оружие"
+      ],
+      "game_branch": "new-test",
+      "sha256": "7a7cc117b1e8df7467b1994ed1dd0d3ab6d5bbf43b4ec7157919856366c65ca6",
+      "icon_url": "",
+      "screenshots": []
+    },
+    {
+      "id": "building_destruction_mod",
+      "name": "Building Destruction",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-building-destruction",
+      "version": "1.0.1",
+      "short_description": "Повреждение зданий при взрывах.",
+      "description": "Разрушение построек и сохранение повреждений для каждого слота. Совместимо с The SVO Drive и Road Arsenal.",
+      "tags": [
+        "разрушения",
+        "физика"
+      ],
+      "game_branch": "new-test",
+      "sha256": "5cc0248fbef9cc47b7112f17c6eb4d6062bdadda4492e563360ee38113d83ee8",
+      "icon_url": "",
+      "screenshots": []
+    },
+    {
+      "id": "tld_russian",
+      "name": "TLD Russian",
+      "author": "ivantrutnev81-maker",
+      "repo": "ivantrutnev81-maker/tld-mod-russian",
+      "version": "1.0.4",
+      "short_description": "Русский интерфейс, подсказки и названия предметов.",
+      "description": "Перевод меню, подсказок взаимодействия, сообщений, настроек и инвентаря. Поддерживает переназначение клавиш. Озвучка и текст на картинках остаются исходными.",
+      "tags": [
+        "русский язык",
+        "интерфейс"
+      ],
+      "game_branch": "new-test",
+      "sha256": "5db75e1d64565f200f66a5619f98ecc434edd482689e7940c29920a2e9e25a51",
+      "icon_url": "",
+      "screenshots": []
     }
   ]
 }
